@@ -1,5 +1,85 @@
 {
   "hotels": {
+    "1228": {
+      "price": "€ 186.00",
+      "available": false
+    },
+    "1227": {
+      "price": "€ 186.00",
+      "available": false
+    },
+    "1229": {
+      "price": "€ 197.00",
+      "available": false
+    },
+    "1230": {
+      "price": "€ 197.00",
+      "available": false
+    },
+    "1232": {
+      "price": "€ 277.00",
+      "available": false
+    },
+    "1231": {
+      "price": "€ 220.00",
+      "available": false
+    },
+    "1236": {
+      "price": "€ 235.00",
+      "available": false
+    },
+    "1235": {
+      "price": "€ 313.00",
+      "available": false
+    },
+    "1233": {
+      "price": "€ 235.00",
+      "available": false
+    },
+    "1234": {
+      "price": "€ 245.00",
+      "available": false
+    },
+    "1237": {
+      "price": "€ 332.00",
+      "available": false
+    },
+    "1218": {
+      "price": "€ 231.00",
+      "available": false
+    },
+    "1219": {
+      "price": "€ 231.00",
+      "available": false
+    },
+    "1220": {
+      "price": "€ 311.00",
+      "available": false
+    },
+    "1221": {
+      "price": "€ 311.00",
+      "available": false
+    },
+    "1222": {
+      "price": "€ 349.00",
+      "available": false
+    },
+    "1223": {
+      "price": "€ 424.00",
+      "available": true
+    },
+    "1224": {
+      "price": "€ 511.00",
+      "available": false
+    },
+    "1225": {
+      "price": "€ 99.00",
+      "available": false
+    },
+    "1226": {
+      "price": "€ 99.00",
+      "available": true
+    },
     "1212": {
       "price": "€ 159.00",
       "available": false
@@ -221,5 +301,5 @@
       "available": false
     }
   },
-  "heartbeat": 1797130596.0868819
+  "heartbeat": 1797311386.8440769
 }
